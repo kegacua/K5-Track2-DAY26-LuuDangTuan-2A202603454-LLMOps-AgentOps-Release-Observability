@@ -1,0 +1,4 @@
+2026-12-12T10:57:32.908674+00:00
+src/run.py rollback --to-version 2 --ticket INC-3454 --reason Khoi-phuc-v2-da-qua-gate
+exit=0 elapsed=0.297s
+Đã rollback: production -> v2 (release rel-61d41873c2)

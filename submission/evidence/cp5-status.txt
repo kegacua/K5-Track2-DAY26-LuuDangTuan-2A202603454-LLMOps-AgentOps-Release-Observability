@@ -1,0 +1,14 @@
+2026-12-12T10:57:33.592186+00:00
+src/run.py status
+exit=0 elapsed=0.312s
+production -> v2 sha256:61c51a03bed3eda4 (release/bundles/v2.yaml)
+  v1 sha256:417e8368e80dc27a logix-mini release/bundles/v1.yaml | v1 baseline production
+  v2 sha256:61c51a03bed3eda4 logix-mini release/bundles/v2.yaml | Làm rõ điều kiện chuyển cấp và ba mức ưu tiên khi xử lý ticket <- production
+  v3 sha256:8a56fb81bb89bbe2 logix-mini release/bundles/v3-hotfix.yaml | Đồng bộ naming camelCase theo Order API v2
+
+Audit gần nhất:
+  2026-12-12T10:56:39+00:00 rel-209b342b46 INCONCLUSIVE paused             v2 -> production v1
+  2026-12-12T10:56:40+00:00 rel-106cbae587 PASS         promoted           v2 -> production v2
+  2026-12-12T10:57:31+00:00 rel-1d26491902 FAIL         blocked            v3 -> production v2
+  2026-12-12T10:57:32+00:00 rel-d4f70585fb FAIL         override-promoted  v3 -> production v3
+  2026-12-12T10:57:32+00:00 rel-61d41873c2 ROLLBACK     rolled-back        v2 -> production v2

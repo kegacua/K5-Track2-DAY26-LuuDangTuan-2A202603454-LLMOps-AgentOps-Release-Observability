@@ -1,0 +1,6 @@
+2026-12-12T10:56:34.414473+00:00
+src/run.py gate --baseline submission/reports/eval-v1-417e8368.json --candidate submission/reports/eval-v1-limit10.json
+exit=2 elapsed=0.344s
+
+GATE (gate-v1): INCONCLUSIVE
+  - candidate.n = 10 < 15

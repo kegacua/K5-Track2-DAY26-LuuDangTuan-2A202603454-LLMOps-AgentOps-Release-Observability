@@ -1,6 +1,5 @@
-2026-12-12T10:56:34.720021+00:00
-src/run.py gate --baseline submission/reports/eval-v1-417e8368.json --candidate submission/reports/eval-v1-temp.json
-exit=1 elapsed=0.312s
+python src/run.py gate --baseline submission/reports/online-v1.json --candidate submission/reports/online-v1-temp.json
+exit=1
 
 GATE (gate-v1): FAIL
   [X  ] json_valid_rate          0.8500 >= 0.95

@@ -32,6 +32,7 @@ def say_hello() -> dict:
 
 async def run_part1_google_adk(langfuse) -> None:
     from google.adk.agents import Agent
+    from google.adk.models.google_llm import Gemini
     from google.adk.runners import Runner
     from google.adk.sessions import InMemorySessionService
     from google.adk.workflow import Workflow
@@ -40,7 +41,11 @@ async def run_part1_google_adk(langfuse) -> None:
     from openinference.instrumentation.google_adk import GoogleADKInstrumentor
 
     print("\n=== Part 1: Google ADK + Langfuse ===")
-    gemini_model = os.environ.get("GEMINI_MODEL", "gemini-3.5-flash")
+    gemini_model = Gemini(
+        model=os.environ.get("GEMINI_MODEL", "gemini-3.5-flash"),
+        retry_options=types.HttpRetryOptions(attempts=3, initial_delay=60, max_delay=65,
+                                             http_status_codes=[429, 503]),
+    )
 
     # TODO 2 (Checkpoint 2): Kích hoạt OpenTelemetry instrumentation cho Google ADK
     # để tự động ghi nhận và gửi spans về Langfuse.

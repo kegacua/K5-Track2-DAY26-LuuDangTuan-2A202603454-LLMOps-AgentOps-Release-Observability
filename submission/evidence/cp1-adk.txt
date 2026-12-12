@@ -1,4 +1,21 @@
-2026-12-12T10:56:32.815878+00:00
+2026-12-12T11:41:58.346710+00:00
 src/part1_adk_tracing.py
-exit=1 elapsed=0.422s
-Thiếu biến môi trường: LANGFUSE_PUBLIC_KEY, LANGFUSE_SECRET_KEY, GOOGLE_API_KEY -> điền vào D:\tuan-D\Document-D\AI_thuc_chien\K5-Track2-DAY26-LuuDangTuan-2A202603454-LLMOps-AgentOps-Release-Observability\.env
+exit=0 elapsed=96.797s
+Langfuse client is authenticated and ready!
+
+=== Part 1: Google ADK + Langfuse ===
+
+--- Example 1: Hello world agent with a tool call ---
+Hello Langfuse 👋
+
+--- Example 2: Named and filterable traces ---
+Hello Langfuse 👋
+
+--- Example 3: Multi-agent pipeline with Workflow ---
+[researcher] * Langfuse is an open-source LLM engineering platform designed to help developers trace, monitor, and debug AI applications in real time.
+* It includes features for prompt management, automated evaluations, and tracking metrics such as cost, latency, and token usage.
+[writer] Langfuse is a great open-source platform that helps developers easily trace, monitor, and optimize their AI applications in real time by managing prompts and tracking key metrics like cost and latency.
+
+--- Example 4: Score traces with user feedback ---
+Hello Langfuse 👋
+Scored trace_id: ce8377a146f97ea16ba8524abd36c664
